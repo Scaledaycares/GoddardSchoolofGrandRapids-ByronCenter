@@ -319,7 +319,7 @@ a:hover {
 #calendly-widget-container {
   position: fixed;
   bottom: 45px;
-  right: 0px;
+  right: 460px;
   width: 425px; /* Increased width */
   height: 450px; /* Adjusted height to make it square */
   z-index: 100;
