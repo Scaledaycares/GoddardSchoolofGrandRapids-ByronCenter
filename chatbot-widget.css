@@ -402,10 +402,11 @@ a:hover {
 @media screen and (max-width: 768px) {
    #chat-widget{
     position:fixed;
-    bottom:50px;
+    bottom:300px;
+    transform:scale(1.5);
   }
    #calendly-widget-container{
-    transform:scale(0.9);
+    transform:scale(1.5);
   }
 }
 
