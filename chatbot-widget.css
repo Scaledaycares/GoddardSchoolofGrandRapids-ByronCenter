@@ -399,17 +399,56 @@ a:hover {
 }
 /* Your existing CSS here */
 
+/* MOBILE: center + bigger */
 @media screen and (max-width: 768px) {
-   #chat-widget{
-    position:fixed;
-    bottom:500px;
-    right:500px;
-    transform:scale(2);
+
+  /* Center the open widget */
+  #chat-widget {
+    position: fixed;
+    left: 50%;
+    right: auto;
+    bottom: 12px;
+
+    transform: translateX(-50%);   /* center horizontally */
+    width: min(95vw, 420px);       /* big but fits screen */
+    height: min(75vh, 600px);      /* tall but fits screen */
+
+    border-radius: 16px;
+    z-index: 2147483647;
   }
-   #calendly-widget-container{
-    transform:scale(2);
+
+  /* Center the toggle button */
+  #chatbot-toggle {
+    position: fixed;
+    left: 50%;
+    right: auto;
+    bottom: 16px;
+
+    transform: translateX(-50%);
+    width: 72px;
+    height: 72px;
+    z-index: 2147483647;
+  }
+
+  /* Match Calendly container to same centered sizing */
+  #calendly-widget-container {
+    position: fixed;
+    left: 50%;
+    right: auto;
+    bottom: 12px;
+
+    transform: translateX(-50%);
+    width: min(95vw, 420px);
+    height: min(75vh, 600px);
+    z-index: 2147483647;
+  }
+
+  /* Optional: make text slightly smaller on small screens */
+  #chat-input, .chat-assistant, .chat-user {
+    font-size: 14px;
   }
 }
+
 
 #link{
   color:white;
